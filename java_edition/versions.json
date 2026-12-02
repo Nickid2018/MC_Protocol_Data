@@ -1,5 +1,15 @@
 [
     {
+        "version": "26.4-pre-3",
+        "protocol_version": 1073742175,
+        "data_version": 5133
+    },
+    {
+        "version": "26.4-pre-2",
+        "protocol_version": 1073742174,
+        "data_version": 5132
+    },
+    {
         "version": "26.4-pre-1",
         "protocol_version": 1073742173,
         "data_version": 5131
