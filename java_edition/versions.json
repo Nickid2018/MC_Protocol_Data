@@ -1,5 +1,30 @@
 [
     {
+        "version": "26.4.1-rc-3",
+        "protocol_version": 1073742180,
+        "data_version": 5139
+    },
+    {
+        "version": "26.4.1-rc-2",
+        "protocol_version": 1073742179,
+        "data_version": 5138
+    },
+    {
+        "version": "26.4.1-rc-1",
+        "protocol_version": 1073742178,
+        "data_version": 5137
+    },
+    {
+        "version": "26.4",
+        "protocol_version": 778,
+        "data_version": 5136
+    },
+    {
+        "version": "26.4-rc-2",
+        "protocol_version": 1073742177,
+        "data_version": 5135
+    },
+    {
         "version": "26.4-rc-1",
         "protocol_version": 1073742176,
         "data_version": 5134
