@@ -1,5 +1,15 @@
 [
     {
+        "version": "26.4.1",
+        "protocol_version": 779,
+        "data_version": 5141
+    },
+    {
+        "version": "26.4.1-rc-4",
+        "protocol_version": 1073742181,
+        "data_version": 5140
+    },
+    {
         "version": "26.4.1-rc-3",
         "protocol_version": 1073742180,
         "data_version": 5139
